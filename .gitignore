@@ -1,0 +1,6 @@
+node_modules/
+.env
+build/
+dist/
+temp_fsd_repo_3/
+temp_fsd_repo_2/
